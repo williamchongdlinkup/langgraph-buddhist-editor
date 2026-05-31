@@ -1,0 +1,15 @@
+langgraph
+google-api-python-client
+google-auth
+google-auth-httplib2
+python-dotenv
+pandas
+rapidfuzz
+google-genai
+beautifulsoup4
+playwright
+pdfplumber
+requests
+olefile
+python-docx
+ddgs

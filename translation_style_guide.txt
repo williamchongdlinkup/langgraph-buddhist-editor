@@ -1,0 +1,292 @@
+# Translation Style Guide — Studies on Humanistic Buddhism
+# Derived from editorial corpus (2,576 Chinese-English pairs, 9 source documents)
+# Used as a style reference in the grounded translation prompt.
+
+## TERM PREFERENCES
+# Format: Chinese -> preferred English [notes / avoided renderings]
+
+# --- Core Dharma actions ---
+人生禮儀 -> rites of life  [encompasses Buddhist ceremonies for birth, graduation, coming of age, marriage, death, etc. NOT "life rituals" or "etiquette of life"]
+提倡 -> promote / support / champion  [NOT "advocate" or "advocacy"]
+推動 -> advance / promote / drive forward  [NOT "push forward"]
+接引 -> attract to Buddhism / serve as a bridge to faith  [NOT "lead in", "reach out to", or "introduce"; always implies drawing someone toward the Dharma]
+弘揚 -> propagate / uphold / promote  [standard FGS usage]
+弘法 -> Dharma propagation / propagate the Dharma  [always capitalise Dharma]
+利生 -> benefit sentient beings / benefit living beings
+住持佛教 -> uphold Buddhism
+護法 -> protect the Dharma / protect Buddhism
+學佛 -> learn Buddhism / practice Buddhism
+光大佛教 -> promote Buddhism / bring glory to Buddhism
+行佛 -> practicing the Buddha's way / acting as a Buddha
+
+# --- People ---
+大師 / 星雲大師 -> Venerable Master Hsing Yun  [always use the full title; NOT "the Master", "Master Hsing Yun", or "Master" alone. Exception: fixed phrases such as "Hsing Yun Model"]
+法師 -> Venerable [Name]  [when appended to a personal Dharma name, e.g. 煮雲法師 -> Venerable Zhuyun; NOT "Dharma Teacher [Name]". As a standalone title meaning the role, use "Dharma Teacher".]
+在家信眾 -> lay believers / lay Buddhists
+出家僧眾 -> monastics
+居士 -> lay Buddhist(s) / layperson  [when referring to named individuals: "lay Buddhist Li Juehe"]
+信眾 -> devotees / lay followers / lay believers  [NOT "the masses" or "the public"; always refers to Buddhist lay practitioners]
+信徒 -> devotees / followers
+社會大眾 -> the people / society / the broader community  [NOT always "the general public"]
+大眾 -> the masses / people  [context-dependent; not always "the public"]
+四眾弟子 -> the fourfold assembly of disciples  [monastics and lay believers together]
+僧信 -> monastics and devotees [the two main groups within Buddhism]
+
+# --- Community and institutions ---
+道場 -> temple / Buddhist center / practice center  [use "temple" for monasteries]
+僧團 -> the Sangha / monastic community
+叢林 -> monastery / monastic institutions
+佛光山 -> Fo Guang Shan (FGS)  [always FGS on second reference]
+人間佛教 -> Humanistic Buddhism  [always capitalised, no article]
+佛學院 -> Buddhist college / monastic college
+清規 / 佛光山清規 -> monastic code / Fo Guang Shan Pure Regulations  [Pure Regulations is the preferred formal title]
+
+# --- Modernisation compound terms ---
+大眾化 -> accessible to all / popularize / bring to the masses
+生活化 -> integrate into daily life / part of everyday life
+國際化 -> internationalize / bring to a global audience
+現代化 -> modernize
+全球化 -> globalization  [noun]; 走向全球 -> expand globally / reach the world
+
+# --- The Four Objectives of Fo Guang Shan ---
+四大宗旨 -> the Four Objectives of Fo Guang Shan
+以文化弘揚佛法 -> propagate the Dharma through culture
+以教育培養人才 -> foster talent through education
+以慈善福利社會 -> benefit society through charity
+以共修淨化人心 -> purify human minds through collective cultivation
+
+# --- Buddhist schools and canonical texts ---
+大乘 / 大乘佛教 -> Mahāyāna / Mahāyāna Buddhism  [NOT "Mahayana"]
+小乘 / 小乘佛教 -> Hīnayāna / Hīnayāna Buddhism  [NOT "Hinayana"]
+維摩詰經 -> Vimalakirti-Nirdesa Sutra (Vimalakīrtinirdeśasūtra)  [English title first, Sanskrit in parentheses on first mention]
+
+# --- Practice and doctrine ---
+共修 -> collective cultivation / collective practice  [NOT "group practice" or "communal worship"]
+念佛法門 -> the practice of chanting / the chanting practice  [NOT "Dharma Gate of Buddha recitation"; 法門 in this compound means practice or approach, not a literal gate]
+念佛 -> chanting / chanting the Buddha's name / Amitabha recitation  [NOT "Nianfo"; pinyin is never used]
+慈善 -> charity / charitable endeavors  [NOT "philanthropy" in FGS context]
+自覺 -> self-awareness / self-awakening  [in the context of Buddhist cultivation]
+淨化 -> purification / purify  [of the mind, body, or society]
+人間淨土 -> Humanistic Pure Land  [the Pure Land realised in this world]
+圓融 -> perfect harmony  [the Buddhist principle of non-dual integration of apparently opposite concepts, e.g. 煩惱即菩提]
+佛由人成 -> Buddhas arise from human beings / the Buddha emerged from humanity
+佛性 -> Buddha-nature  [always hyphenated]
+平等 -> equality  [in Buddhist context; not "equity"]
+僧伽教育 -> Sangha education / monastic education
+方便 / 善巧方便 -> skillful means  [NOT "expedient means" in FGS publications]
+般若 -> Prajna  [with diacritic Prajña preferred in Sanskrit; "Prajna" acceptable in non-Skt context]
+菩薩道 -> the Bodhisattva path
+六度四攝 -> the Six Paramitas and Four Means of Embracing
+五戒十善 -> the Five Precepts and Ten Virtues
+
+# --- From artcle24075 (academic article on Humanistic Buddhism) ---
+四給 -> the Four Givings  [給人信心、給人歡喜、給人希望、給人方便]
+佛光四句偈 -> the Four Line Teaching of Humanistic Buddhism
+檀講師 -> Lay Dharma Teacher
+工作信條 -> Working Creed  [佛光人工作信條 -> Working Creed of Fo Guang Members]
+契理契機 -> adapting to conditions while remaining unmoved  [confirmed across multiple docs]
+宗長 -> Chairperson of the Board of Directors  [FGS institutional title; NOT "Head Abbot"; 開山宗長 -> Founding Patriarch]
+佛陀本懷 -> the Buddha's original intent  [confirmed across multiple docs]
+
+# --- From 星雲大師行狀 (Obituary corpus) ---
+創辦 / 成立 -> found / establish  [NOT "set up" or "create"]
+受具足戒 -> receive full ordination
+三壇大戒 -> Triple Platform Full Ordination Ceremony
+傳戒 -> confer ordination
+得戒和尚 -> preceptor  [the monk who confers precepts]
+圓寂 / 化世圓滿 -> entered nirvana / passed into nirvana  [NOT "passed away" alone]
+生涯 -> course of his Dharma propagation / life of Dharma propagation / path  [NOT "career" — carries secular, professional connotations unsuited to monastic vocation]
+住持 -> abbot  [of a specific temple; NOT "住持佛教" which = "uphold Buddhism"]
+法脈 -> Dharma lineage
+傳承 -> lineage / succession
+開山 -> founding [of a monastery]; 開山祖師 -> founding patriarch
+
+
+## STYLE NOTES
+
+1. Prefer compression over unpacking. Chinese often enumerates; English can consolidate.
+   BAD:  "bridging the distance between it and the general public"
+   GOOD: "bringing it closer to the people"
+
+2. Active voice. Avoid passive constructions where Chinese uses active.
+   BAD:  "the importance was placed on social responsibility"
+   GOOD: "demonstrating FGS's emphasis on social responsibility"
+
+3. Do not insert words that unpack obvious meaning.
+   BAD:  "the responsibility and mission that they shared together"
+   GOOD: "a shared responsibility and mission"
+
+4. Do not strand short Chinese clauses as isolated English sentences.
+   Chinese often opens with a brief thesis clause (e.g. 佛法與生活是不二的) followed by
+   elaboration. Integrate these as subordinate or participial constructions rather than
+   leaving them as standalone sentences.
+   BAD:  "The Dharma and daily life are inseparable. Venerable Master used the Dharma..."
+   GOOD: "Believing the Dharma and daily life to be inseparable, Venerable Master used
+          the Dharma to guide everyday existence, bringing it closer to the people."
+
+5. Quoted passages within the Chinese retain their own punctuation in English.
+   Use double quotation marks for the outer quote; single for quotes within quotes.
+
+6. Maintain scholarly register — this is journal prose, not popular writing.
+   Avoid: colloquialisms, contractions, overly casual phrasing.
+
+7. Sanskrit terms always use full diacritics. Required forms:
+   - Mahāyāna  (NOT "Mahayana")
+   - Hīnayāna  (NOT "Hinayana")
+   - Prajñā    (NOT "prajna")
+   - Aśvaghoṣa (NOT "Asvaghosa")
+   The fully transcribed Sanskrit name of a sutra should appear in parentheses immediately
+   after its English title on first mention, e.g.: Vimalakirti-Nirdesa Sutra (Vimalakīrtinirdeśasūtra).
+   Established FGS romanisations take precedence: Venerable Master Hsing Yun (not Xingyun).
+
+8. Do not use em-dashes. Heavy em-dash use is a hallmark of AI translation and must be
+   avoided. Use commas, colons, semicolons, or restructure the sentence instead.
+   BAD:  "purify human minds through collective cultivation — a concrete embodiment..."
+   GOOD: "purify human minds through collective cultivation, the most concrete
+          embodiment of Humanistic Buddhism."
+
+   This prohibition applies especially to the pattern of bracketing a mid-sentence
+   list with a pair of em-dashes. Introduce the list with a colon; attach the
+   concluding clause with a comma.
+   BAD:  "advancing toward the Four Objectives—propagate...cultivation—marking the
+          initial emergence..."
+   GOOD: "advancing toward the Four Objectives: propagate...cultivation, marking
+          the initial emergence..."
+
+9. Do not render Chinese enumerations as bulleted or numbered lists. Chinese text that
+   lists items should be translated as flowing English prose. If the sequence matters,
+   use inline connectors: "first...second...finally" or semicolons.
+   BAD:  "There are three principles:
+          1. Compassion
+          2. Wisdom
+          3. Practice"
+   GOOD: "Three principles guide this: compassion, wisdom, and practice."
+
+   When a series of parallel activities shares a common subject, state the subject
+   once at the head and omit it from subsequent semicolon-separated groups. Do not
+   repeat the pronoun for each group.
+   BAD:  "He presided over the Association; he established a choir; and he founded
+          the Center..."
+   GOOD: "He presided over the Association; established a choir; and founded the
+          Center..."
+
+10. Parallel Chinese structures (e.g. the Four Objectives listed as four 以…V…N clauses)
+    are rendered as a colon-introduced English list using gerunds or infinitives.
+    BAD:  "using culture to propagate the Dharma, using education to nurture talent..."
+    GOOD: "propagate the Dharma through culture, foster talent through education,
+           benefit society through charity, and purify human minds through collective
+           cultivation, the most concrete embodiment of the spirit of Humanistic Buddhism."
+
+11. Minimize bold and quotation-mark emphasis. Follow the Chinese minimally; do not add
+    emphasis that is not in the source. Prefer removing italics for sayings and smaller
+    quotations to maintain consistency with larger block quotations.
+
+12. Chinese academic prose habitually completes a three-part rhetorical cycle:
+    Claim → Evidence → Restatement (introduced by 據此、由此可見、由此可知、綜上所述、
+    從此可見 or similar). In English the restatement is almost always redundant —
+    the evidence speaks for itself. Collapse it: fold the logic into the evidence
+    introduction rather than restating the conclusion.
+    BAD:  "Leiyin Temple was the earliest base. [diary entry]. Accordingly, it can
+          be said that Yilan is the fundamental source of FGS's Dharma propagation."
+    GOOD: "This is evidenced in his diary entry: [diary entry]." (restatement
+          sentence dropped; claim introduction rephrased to signal the evidence)
+    Two steps, both required: (1) drop the 據此 restatement sentence — always;
+    (2) rephrase the claim-to-evidence introduction so it signals the evidence
+    ("This is evidenced by...", "as confirmed by...", "as his diary records..."),
+    making the suppression seamless. Do NOT keep the restatement and add bridging
+    language — bridge language replaces the restatement, it does not justify it.
+    Exception: if the 據此 sentence introduces genuinely new information or a new
+    direction of argument rather than restating the claim, translate it in full.
+
+13. When a Chinese locality name (city, county, district) precedes a temple or
+    organization name, render the locality as a prepositional phrase after the
+    institution name — never as a prefix to it.
+    BAD:  "Yilan Leiyin Temple"
+    GOOD: "Leiyin Temple in Yilan"
+    Exception: if the glossary annotation supplies an English name that already
+    includes the locality (e.g. "Los Angeles Hsi Lai Temple"), use that form exactly.
+
+
+14. Chinese 「」 marks both direct quotations and named entities (organizations,
+    programs, events, place names, practice names, activity labels). Apply Chicago
+    style to determine punctuation in English:
+
+    (a) Named entities — organizations, programs, events, place names, activity
+        labels — take no special punctuation. Drop the quotation marks entirely
+        and treat the name as a proper noun.
+        BAD:  the "Saturday Buddhist Chanting Association"
+        GOOD: the Saturday Buddhist Chanting Association
+        BAD:  centered on "chanting" and "expounding the Dharma"
+        GOOD: centered on chanting and expounding the Dharma
+
+    (b) Titles of non-book publications — reports, articles, chapters, conference
+        papers, internal documents — retain as English double quotation marks per
+        Chicago style.
+        BAD:  the Report of the First Lay Buddhist Assembly
+        GOOD: the "Report of the First Lay Buddhist Assembly"
+
+    (c) Titles of books, journals, and canonical texts — render in italics (mark
+        with *Title* in plain text for downstream processing).
+
+    (d) Direct speech or verbatim quotations — retain as English double quotation
+        marks.
+
+
+15. When consecutive sentences reference years in chronological sequence, prefer a
+    relative temporal connector over repeating the specific year, to avoid a
+    mechanical date-list progression.
+    BAD:  "In 1952, Leiyin Temple established... In 1953, Venerable Master arrived..."
+    GOOD: "In 1952, Leiyin Temple established... In the following year, Venerable
+          Master arrived..."
+    Use: "in the following year," "the next year," "that same year," or similar,
+    as context allows.
+
+16. Chinese adverbial modifiers attached to verbs of state or action often carry
+    meaningful semantic weight beyond the bare verb. Evaluate whether the modifier
+    adds a significant distinction — if so, preserve that meaning in English even
+    if the exact word choice varies.
+    Example: 長駐 vs 駐 — 長 signals permanence, not a temporary stay. Render as
+    "took up permanent residence," "settled," or similar — not merely "resided" or
+    "stayed."
+    Apply this to degree, duration, and frequency modifiers generally: do not drop
+    them unless they are purely rhetorical intensifiers with no semantic content.
+
+
+17. This is biographical and historical prose. Use past tense for all narrative verbs
+    describing historical actions, states, or conditions, even when the Chinese uses
+    the present-tense copula 是.
+    BAD:  "The chanting practice is one of the most skillful means to attract lay believers"
+    GOOD: "The chanting practice was one of the most skillful means to attract lay believers"
+    Exception: timeless doctrinal statements (e.g. "The Dharma and daily life are not two")
+    may remain in present tense when they express a universal truth, not a historical event.
+
+18. On first mention of Venerable Master Hsing Yun in each paragraph, always use the
+    full name "Venerable Master Hsing Yun." Subsequent mentions within the same paragraph
+    may use "Venerable Master" alone.
+    BAD:  "Upon arriving in Yilan, Venerable Master began formulating..."  (first mention)
+    GOOD: "Upon arriving in Yilan, Venerable Master Hsing Yun began formulating..."
+    This applies even when the Chinese has only 大師 without 星雲.
+
+
+## FEW-SHOT EXAMPLES
+# Five representative Chinese->English pairs demonstrating the target style.
+
+---EXAMPLE 1---
+ZH: 大師提出「人生禮儀」即是達成「佛法生活化，生活佛法化」的方式。
+EN: Venerable Master proposed the rites of life as the means to achieve the integration of Dharma into daily life and daily life into the Dharma.
+
+---EXAMPLE 2---
+ZH: 佛教的發展，只靠出家人是不夠的，大師組織信眾，提升其地位，讓信眾在佛教裡成為中堅幹部，協助弘法事業的推動，共同光大佛教。
+EN: The development of Buddhism cannot rely solely on monastics. Venerable Master organized lay Buddhists, elevated their status, and made them the backbone within Buddhism, so both monastics and laity can promote Buddhism through Dharma propagation.
+
+---EXAMPLE 3---
+ZH: 「宜蘭念佛會佛教青年歌詠隊」是以音樂歌詠方式接引有理念、有熱情的年輕人到雷音寺學佛。大師認為，藉由傳唱佛教歌曲來接引青年，是弘法的一大方便。成立最初只有念佛會的青年蓮友，之後陸續吸引了一群優秀的知識青年加入。
+EN: The Yilan Buddhist Chanting Association's Buddhist Youth Choir was a means of attracting young people with ideals and passion to learn Buddhism at Leiyin Temple through the medium of choral singing. Venerable Master believed that attracting youth through the singing of Buddhist songs is a great skillful means for spreading the Dharma. When it was first established, it only consisted of young members of the Buddhist Chanting Association, but it subsequently attracted a group of outstanding intellectual youths.
+
+---EXAMPLE 4---
+ZH: 1967年佛光山開創之初，星雲大師即明訂佛光山四大宗旨為：「以文化弘揚佛法，以教育培養人才，以慈善福利社會，以共修淨化人心」，此可謂人間佛教精神最具體的體現。
+EN: At the founding of Fo Guang Shan in 1967, Venerable Master Hsing Yun established the Four Objectives of Fo Guang Shan: propagate the Dharma through culture, foster talent through education, benefit society through charity, and purify human minds through collective cultivation, the most concrete embodiment of the spirit of Humanistic Buddhism.
+
+---EXAMPLE 5---
+ZH: 大師認為，佛教音樂的未來發展應該朝向普及化和創新性。佛教音樂要普及，應該要走向群眾，讓更多人參與，發揮佛教文化的影響力；其次，佛教音樂需要創新，創作適應大眾的佛曲音樂，吸引年輕人的關注，以音樂作為接引的橋梁。此外，在各道場中成立相關佛教音樂組織，更重要的是未來有更多音樂家如馬鳴菩薩和弘一大師的出現，共同推動佛教音樂的發展。
+EN: Venerable Master believed that the future development of Buddhist music should move towards popularization and innovation. To popularize Buddhist music, it should be brought to the masses, allowing more people to participate to broaden the influence of Buddhist cultural expressions. In terms of innovation, the Buddhist music that is created has to adapt to the public and draw the attention of young people, so that music can serve as a bridge to faith. The establishment of relevant Buddhist music organizations in various temples is important, and even more crucial is to encourage the emergence of more musicians like Aśvaghoṣa and Master Hongyi in order to further the development of Buddhist music.

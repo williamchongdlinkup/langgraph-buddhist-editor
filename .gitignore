@@ -1,0 +1,34 @@
+# Secrets and credentials
+.env
+vertextrial-*.json
+*.json.credentials
+
+# Local Claude Code config
+.claude/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Logs and run artifacts
+*.log
+tmp_*.txt
+m5_out.txt
+m5_err.txt
+extracted_output.txt
+out.txt
+
+# Scraped data caches (not for redistribution)
+*_cache.json
+
+# OS artifacts
+.DS_Store
+Thumbs.db

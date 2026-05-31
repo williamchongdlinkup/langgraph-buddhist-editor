@@ -1,0 +1,18 @@
+BILINGUAL EDITING & TERMINOLOGY VERIFICATION WORKFLOW
+
+In my bilingual editing practice, I employ a meticulous, data-driven verification workflow to ensure terminology accuracy and contextual alignment, as demonstrated by my handling of the localized term "高雄佛教堂". 
+
+1. Phase 1: Exact-Match Discovery
+I initiate the process by cross-referencing the source term with tentative English equivalents using exact-match search operators (e.g., "高雄佛教堂" "Kaohsiung"). This initial sweep uncovers existing translations and separates casual or localized variants from official names.
+
+2. Phase 2: Comparative Categorization
+Next, I isolate the leading alternatives—in this case, "Kaohsiung Temple", "Fo Guang Kaohsiung Buddhist Temple", and "Kaohsiung Buddhist Hall"—and run dedicated parallel searches for each to map out their digital footprint and domain authority.
+
+3. Phase 3: Domain and Register Evaluation
+I evaluate the search results based on target audience and register:
+   * Casual/Commercial: Discovered that "Kaohsiung Temple" was relegated primarily to user-generated tourism and booking platforms like Tripadvisor and Trip.com.
+   * Low-Frequency: Filtered out "Fo Guang Kaohsiung Buddhist Temple" due to its negligible, single-site digital presence.
+   * Authoritative/Academic: Identified "Kaohsiung Buddhist Hall" as the dominant rendering across academic journals, historical museum archives, and official organizational correspondence (such as Fo Guang Shan global letters).
+
+4. Phase 4: Final Selection
+Guided by institutional weight and academic alignment, I confidently select the most authoritative translation ("Kaohsiung Buddhist Hall"), ensuring the final text carries the appropriate register and institutional integrity.
